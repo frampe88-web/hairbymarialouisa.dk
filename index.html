@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maria Louisa – Frisør i Vejle | Foldegade 2</title>
+<meta name="description" content="Maria Louisa er frisør i Vejle med speciale i klip, farve, reflekser og specialteknikker som balayage og babylights. Book en tid på Foldegade 2, 7100 Vejle.">
+<meta name="keywords" content="frisør vejle, frisør foldegade, hårklip vejle, balayage vejle, babylights vejle, farve vejle, Maria Louisa frisør">
+<meta property="og:title" content="Maria Louisa – Frisør i Vejle">
+<meta property="og:description" content="Eksklusiv hårpleje i hjertet af Vejle. Klip, farve, reflekser og specialteknikker.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hairbymarialouisa.dk">
+<link rel="canonical" href="https://hairbymarialouisa.dk">
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3NSXNYVPJT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3NSXNYVPJT');
+</script>
+
+<!-- Schema.org structured data for local SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Maria Louisa",
+  "image": "https://hairbymarialouisa.dk/images/maria.jpg",
+  "url": "https://hairbymarialouisa.dk",
+  "telephone": "+4526801972",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Foldegade 2",
+    "addressLocality": "Vejle",
+    "postalCode": "7100",
+    "addressCountry": "DK"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 55.7093,
+    "longitude": 9.5362
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "15:00" }
+  ],
+  "priceRange": "kr.kr.",
+  "sameAs": ["https://www.instagram.com/foldegade_marialouisa/"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Satoshi:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --beige: #F6F1EB;
+  --nude: #E7C3B2;
+  --espresso: #5B473E;
+  --mauve: #B58A94;
+  --white: #fff;
+  --text: #3a2e2a;
+}
+html { scroll-behavior: smooth; font-size: 16px; }
+body { font-family: 'Satoshi', sans-serif; background: var(--beige); color: var(--text); overflow-x: hidden; }
+
+/* NAV */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.2rem 2.5rem;
+  background: rgba(246,241,235,0.93); backdrop-filter: blur(8px);
+  border-bottom: 0.5px solid rgba(181,138,148,0.2);
+}
+.nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 400; letter-spacing: 0.2em; color: var(--espresso); text-decoration: none; }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a { font-size: 0.78rem; letter-spacing: 0.1em; color: var(--espresso); text-decoration: none; opacity: 0.65; transition: opacity 0.2s; }
+.nav-links a:hover { opacity: 1; }
+.nav-cta { background: transparent; color: var(--espresso); border: 1px solid var(--espresso); padding: 0.55rem 1.3rem; font-family: 'Satoshi', sans-serif; font-size: 0.75rem; letter-spacing: 0.1em; cursor: pointer; transition: all 0.25s; }
+.nav-cta:hover { background: var(--espresso); color: var(--beige); }
+
+/* HERO */
+.hero {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  background: var(--beige); padding: 8rem 2rem 5rem; position: relative; overflow: hidden;
+}
+.hero-bg-circle { position: absolute; top: -10%; right: -5%; width: 55vw; height: 55vw; border-radius: 50%; background: rgba(231,195,178,0.15); pointer-events: none; }
+.hero-inner { max-width: 820px; text-align: center; position: relative; }
+.hero-eyebrow { font-size: 0.7rem; letter-spacing: 0.28em; color: var(--mauve); margin-bottom: 1.5rem; font-weight: 500; }
+.hero h1 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(3rem, 7vw, 5.5rem); line-height: 1.1; color: var(--espresso); margin-bottom: 1.5rem; opacity: 0; animation: fadeUp 1s ease 0.2s forwards; }
+.hero h1 em { font-style: italic; }
+.hero-sub { font-size: 0.95rem; color: var(--espresso); opacity: 0; letter-spacing: 0.03em; line-height: 1.85; margin-bottom: 2.5rem; animation: fadeUp 1s ease 0.5s forwards; }
+.hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; opacity: 0; animation: fadeUp 1s ease 0.8s forwards; }
+
+.btn-primary { background: var(--espresso); color: var(--beige); border: 1px solid var(--espresso); padding: 0.9rem 2.2rem; font-family: 'Satoshi', sans-serif; font-size: 0.8rem; letter-spacing: 0.1em; cursor: pointer; transition: all 0.25s; text-decoration: none; display: inline-block; }
+.btn-primary:hover { background: var(--mauve); border-color: var(--mauve); }
+.btn-outline { background: transparent; color: var(--espresso); border: 1px solid var(--espresso); padding: 0.9rem 2.2rem; font-family: 'Satoshi', sans-serif; font-size: 0.8rem; letter-spacing: 0.1em; cursor: pointer; transition: all 0.25s; text-decoration: none; display: inline-block; }
+.btn-outline:hover { background: var(--espresso); color: var(--beige); }
+
+/* INFO STRIP */
+.info-strip { background: var(--espresso); padding: 1.2rem 2.5rem; display: flex; align-items: center; justify-content: center; gap: 3rem; flex-wrap: wrap; }
+.info-item { display: flex; flex-direction: column; gap: 0.2rem; }
+.info-label { font-size: 0.62rem; letter-spacing: 0.2em; color: rgba(246,241,235,0.45); }
+.info-value { font-size: 0.82rem; color: var(--beige); }
+.info-value a { color: var(--beige); text-decoration: none; }
+.info-value a:hover { color: var(--nude); }
+.info-sep { width: 1px; height: 28px; background: rgba(246,241,235,0.12); }
+
+/* SECTIONS */
+section { padding: 6rem 2rem; }
+.section-inner { max-width: 1000px; margin: 0 auto; }
+.section-label { font-size: 0.66rem; letter-spacing: 0.3em; color: var(--mauve); font-weight: 500; margin-bottom: 0.8rem; display: block; }
+.section-title { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2rem, 4vw, 3rem); color: var(--espresso); line-height: 1.15; margin-bottom: 1.5rem; }
+.section-title em { font-style: italic; }
+
+/* ABOUT */
+.about { background: var(--white); }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.about-image-wrap { position: relative; }
+.about-image-wrap img { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; }
+.about-image-placeholder { background: linear-gradient(140deg, var(--nude) 0%, var(--mauve) 100%); aspect-ratio: 3/4; display: flex; align-items: center; justify-content: center; }
+.about-image-label { font-family: 'Cormorant Garamond', serif; font-size: 0.8rem; color: rgba(255,255,255,0.6); letter-spacing: 0.15em; }
+.about-text p { font-size: 0.93rem; line-height: 1.95; color: var(--espresso); opacity: 0.8; }
+.about-text p + p { margin-top: 1rem; }
+.about-qualities { display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; }
+.quality-badge { border: 0.5px solid rgba(181,138,148,0.4); padding: 0.35rem 0.9rem; font-size: 0.68rem; letter-spacing: 0.14em; color: var(--espresso); opacity: 0.75; }
+
+/* SERVICES / PRISLISTE */
+.services { background: var(--beige); }
+.price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
+.price-category { background: var(--white); padding: 2rem; }
+.price-category-title { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 300; color: var(--espresso); margin-bottom: 1.2rem; padding-bottom: 0.8rem; border-bottom: 0.5px solid rgba(181,138,148,0.25); }
+.price-row { display: flex; justify-content: space-between; align-items: baseline; padding: 0.55rem 0; border-bottom: 0.5px solid rgba(91,71,62,0.06); gap: 1rem; }
+.price-row:last-child { border-bottom: none; }
+.price-name { font-size: 0.85rem; color: var(--espresso); opacity: 0.85; }
+.price-amount { font-size: 0.82rem; color: var(--mauve); font-weight: 500; white-space: nowrap; letter-spacing: 0.04em; }
+
+/* GALLERY */
+.gallery { background: var(--espresso); }
+.gallery .section-label { color: var(--nude); }
+.gallery .section-title { color: var(--beige); }
+.gallery-intro { color: rgba(246,241,235,0.65); font-size: 0.9rem; line-height: 1.9; max-width: 480px; margin-bottom: 3rem; }
+.gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
+.gallery-item { position: relative; overflow: hidden; transition: opacity 0.3s; cursor: pointer; }
+.gallery-item:hover { opacity: 0.75; }
+.gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gallery-item:nth-child(1) { grid-column: span 2; aspect-ratio: 16/9; }
+.gallery-item:nth-child(2) { aspect-ratio: 3/4; }
+.gallery-item:nth-child(3) { aspect-ratio: 3/4; }
+.gallery-item:nth-child(4) { aspect-ratio: 16/9; }
+.gallery-item:nth-child(5) { aspect-ratio: 1; }
+.gallery-placeholder { background: rgba(231,195,178,0.1); display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+.gallery-placeholder span { font-family: 'Cormorant Garamond', serif; font-size: 0.7rem; color: rgba(246,241,235,0.2); letter-spacing: 0.15em; }
+.gallery-tag { position: absolute; bottom: 0.8rem; left: 0.9rem; font-size: 0.62rem; letter-spacing: 0.14em; color: rgba(246,241,235,0.6); }
+
+/* INSTAGRAM */
+.instagram { background: var(--white); }
+.instagram-header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 2.5rem; flex-wrap: wrap; gap: 1rem; }
+.instagram-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.5rem; }
+.insta-placeholder { aspect-ratio: 1; background: var(--beige); display: flex; align-items: center; justify-content: center; font-size: 0.65rem; letter-spacing: 0.1em; color: rgba(91,71,62,0.3); }
+.insta-note { font-size: 0.75rem; color: var(--espresso); opacity: 0.45; margin-top: 1rem; letter-spacing: 0.04em; }
+
+/* TESTIMONIALS */
+.testimonials { background: var(--beige); }
+.testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 3rem; background: rgba(91,71,62,0.07); border: 1px solid rgba(91,71,62,0.07); }
+.testimonial-card { padding: 2rem 1.8rem; background: var(--beige); }
+.testimonial-stars { color: var(--mauve); font-size: 0.75rem; letter-spacing: 0.15em; margin-bottom: 1rem; }
+.testimonial-text { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.05rem; line-height: 1.75; color: var(--espresso); margin-bottom: 1.2rem; }
+.testimonial-author { font-size: 0.68rem; letter-spacing: 0.14em; color: var(--mauve); font-weight: 500; }
+.google-badge { display: inline-flex; align-items: center; gap: 0.6rem; margin-top: 2.5rem; border: 0.5px solid rgba(181,138,148,0.35); padding: 0.7rem 1.3rem; font-size: 0.72rem; letter-spacing: 0.1em; color: var(--espresso); opacity: 0.7; cursor: pointer; transition: opacity 0.2s; text-decoration: none; }
+.google-badge:hover { opacity: 1; }
+
+/* CONTACT */
+.contact { background: var(--white); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+.contact-info p { font-size: 0.9rem; line-height: 1.9; color: var(--espresso); opacity: 0.75; margin-bottom: 2rem; }
+.contact-details { list-style: none; margin-bottom: 1.5rem; }
+.contact-details li { display: flex; align-items: flex-start; gap: 1rem; font-size: 0.85rem; color: var(--espresso); padding: 0.75rem 0; border-bottom: 0.5px solid rgba(181,138,148,0.18); }
+.contact-details li span:first-child { font-size: 0.62rem; letter-spacing: 0.16em; color: var(--mauve); min-width: 90px; margin-top: 0.15rem; font-weight: 500; }
+.contact-details a { color: var(--espresso); text-decoration: none; }
+.contact-details a:hover { color: var(--mauve); }
+.booking-note { background: var(--beige); border-left: 2px solid var(--mauve); padding: 1rem 1.2rem; font-size: 0.8rem; line-height: 1.7; color: var(--espresso); opacity: 0.8; margin-top: 1.5rem; }
+
+.contact-form { display: flex; flex-direction: column; gap: 1.1rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.3rem; }
+.form-group label { font-size: 0.65rem; letter-spacing: 0.18em; color: var(--espresso); opacity: 0.6; }
+.form-group input, .form-group textarea, .form-group select { background: transparent; border: none; border-bottom: 1px solid rgba(91,71,62,0.2); padding: 0.65rem 0; font-family: 'Satoshi', sans-serif; font-size: 0.9rem; color: var(--espresso); outline: none; transition: border-color 0.2s; border-radius: 0; -webkit-appearance: none; }
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-bottom-color: var(--mauve); }
+.form-group textarea { resize: vertical; min-height: 90px; }
+.form-submit { align-self: flex-start; margin-top: 0.5rem; }
+#form-success { display: none; font-size: 0.82rem; color: var(--mauve); margin-top: 0.8rem; }
+
+/* MAP */
+.map-wrap { margin-top: 4rem; }
+.map-wrap iframe { width: 100%; height: 300px; border: none; filter: grayscale(30%); }
+
+/* FOOTER */
+footer { background: var(--espresso); padding: 2.8rem 2.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.2rem; }
+.footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1rem; letter-spacing: 0.22em; color: var(--beige); }
+.footer-text { font-size: 0.68rem; color: rgba(246,241,235,0.38); letter-spacing: 0.06em; }
+.footer-social { display: flex; gap: 1.5rem; }
+.footer-social a { font-size: 0.68rem; letter-spacing: 0.12em; color: rgba(246,241,235,0.45); text-decoration: none; transition: color 0.2s; }
+.footer-social a:hover { color: var(--nude); }
+
+/* STICKY CTA */
+.sticky-cta { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 200; background: var(--espresso); color: var(--beige); border: none; padding: 0.85rem 1.7rem; font-family: 'Satoshi', sans-serif; font-size: 0.78rem; letter-spacing: 0.1em; cursor: pointer; box-shadow: 0 4px 20px rgba(91,71,62,0.25); transition: background 0.25s; display: none; }
+.sticky-cta:hover { background: var(--mauve); }
+.sticky-cta.visible { display: block; }
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+@media (max-width: 768px) {
+  nav { padding: 1rem 1.2rem; }
+  .nav-links { display: none; }
+  .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .price-grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-item:nth-child(1) { grid-column: span 2; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .instagram-grid { grid-template-columns: repeat(3, 1fr); }
+  .info-strip { gap: 1.2rem; padding: 1rem 1.2rem; }
+  .info-sep { display: none; }
+  section { padding: 4rem 1.2rem; }
+  footer { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#top" class="nav-logo">MARIA LOUISA</a>
+  <ul class="nav-links">
+    <li><a href="#om">Om mig</a></li>
+    <li><a href="#priser">Priser</a></li>
+    <li><a href="#galleri">Galleri</a></li>
+    <li><a href="#kontakt">Kontakt</a></li>
+  </ul>
+  <button class="nav-cta" onclick="document.getElementById('kontakt').scrollIntoView({behavior:'smooth'})">Kontakt mig</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg-circle"></div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow">FRISØR · FOLDEGADE 2, VEJLE</p>
+    <h1>Skønhed starter<br>med at blive <em>set.</em></h1>
+    <p class="hero-sub">Hos Maria Louisa handler hår om mere end klip.<br>Det handler om at føle sig som sig selv.</p>
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="document.getElementById('kontakt').scrollIntoView({behavior:'smooth'})">Kontakt mig</button>
+      <button class="btn-outline" onclick="document.getElementById('om').scrollIntoView({behavior:'smooth'})">Lær mig at kende</button>
+    </div>
+  </div>
+</section>
+
+<!-- INFO STRIP -->
+<div class="info-strip">
+  <div class="info-item">
+    <span class="info-label">ADRESSE</span>
+    <span class="info-value">Foldegade 2, 7100 Vejle</span>
+  </div>
+  <div class="info-sep"></div>
+  <div class="info-item">
+    <span class="info-label">TELEFON</span>
+    <span class="info-value"><a href="tel:+4526801972">26 80 19 72</a></span>
+  </div>
+  <div class="info-sep"></div>
+  <div class="info-item">
+    <span class="info-label">ÅBNINGSTIDER</span>
+    <span class="info-value">Man–Fre 9–18 · Lør 9–15</span>
+  </div>
+  <div class="info-sep"></div>
+  <div class="info-item">
+    <span class="info-label">INSTAGRAM</span>
+    <span class="info-value"><a href="https://www.instagram.com/foldegade_marialouisa/" target="_blank" rel="noopener">@foldegade_marialouisa</a></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="om">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-image-wrap">
+        <!-- Skift src til dit billede, fx images/maria.jpg -->
+        <div class="about-image-placeholder">
+          <span class="about-image-label">→ Billede af Maria</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-label">OM MIG</span>
+        <h2 class="section-title">Kreativitet<br>møder <em>omsorg</em></h2>
+        <p>Mit navn er Maria Louisa, og jeg er frisør i hjertet af Vejle. Jeg tror på, at et godt hår ikke blot handler om teknik — det handler om at lytte, forstå og skabe noget, der føles som dig.</p>
+        <p>Hvert besøg hos mig er en oplevelse, ikke bare en service. Du bliver set, hørt og forlader stolen med fornyet selvtillid og et smil.</p>
+        <p>Jeg arbejder med alt fra hverdagsklip til avancerede farveteknikker som balayage og babylights — altid med øje for det, der klæder netop dig.</p>
+        <div class="about-qualities">
+          <span class="quality-badge">KREATIV</span>
+          <span class="quality-badge">IMØDEKOMMENDE</span>
+          <span class="quality-badge">STILREN</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRISLISTE -->
+<section class="services" id="priser">
+  <div class="section-inner">
+    <span class="section-label">PRISLISTE</span>
+    <h2 class="section-title">Hvad <em>koster det?</em></h2>
+    <div class="price-grid">
+
+      <div class="price-category">
+        <div class="price-category-title">Klip</div>
+        <div class="price-row"><span class="price-name">Herreklip</span><span class="price-amount">450 kr.</span></div>
+        <div class="price-row"><span class="price-name">Dameklip</span><span class="price-amount">fra 495 kr.</span></div>
+        <div class="price-row"><span class="price-name">Børneklip</span><span class="price-amount">450 kr.</span></div>
+      </div>
+
+      <div class="price-category">
+        <div class="price-category-title">Farve</div>
+        <div class="price-row"><span class="price-name">Bundfarve</span><span class="price-amount">fra 800 kr.</span></div>
+        <div class="price-row"><span class="price-name">Helfarve over skuldrene</span><span class="price-amount">fra 1.000 kr.</span></div>
+        <div class="price-row"><span class="price-name">Helfarve under skuldrene</span><span class="price-amount">fra 1.300 kr.</span></div>
+      </div>
+
+      <div class="price-category">
+        <div class="price-category-title">Reflekser</div>
+        <div class="price-row"><span class="price-name">Reflekser kun toppen</span><span class="price-amount">fra 1.300 kr.</span></div>
+        <div class="price-row"><span class="price-name">Reflekser hele håret</span><span class="price-amount">fra 1.800 kr.</span></div>
+        <div class="price-row"><span class="price-name">Specialteknikker (balayage, babylights m.fl.)</span><span class="price-amount">fra 2.000 kr.</span></div>
+      </div>
+
+      <div class="price-category">
+        <div class="price-category-title">Toning</div>
+        <div class="price-row"><span class="price-name">Toning over skuldrene</span><span class="price-amount">475 kr.</span></div>
+        <div class="price-row"><span class="price-name">Toning under skuldrene</span><span class="price-amount">675 kr.</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="galleri">
+  <div class="section-inner">
+    <span class="section-label">MIT ARBEJDE</span>
+    <h2 class="section-title" style="color:var(--beige)">Resultater der <em>taler</em></h2>
+    <p class="gallery-intro">Hvert hoved er unikt. Her er et udsnit af mit arbejde — fra hverdagsklip til store transformationer.</p>
+    <div class="gallery-grid">
+      <!-- Erstat .gallery-placeholder med <img src="images/galleri-1.jpg" alt="Balayage"> osv. -->
+      <div class="gallery-item">
+        <div class="gallery-placeholder"><span>Billede 1</span></div>
+        <span class="gallery-tag">BALAYAGE</span>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder"><span>Billede 2</span></div>
+        <span class="gallery-tag">KLIP</span>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder"><span>Billede 3</span></div>
+        <span class="gallery-tag">FARVE</span>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder"><span>Billede 4</span></div>
+        <span class="gallery-tag">REFLEKSER</span>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder"><span>Billede 5</span></div>
+        <span class="gallery-tag">STYLING</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="instagram">
+  <div class="section-inner">
+    <div class="instagram-header">
+      <div>
+        <span class="section-label">FØLG MED PÅ INSTAGRAM</span>
+        <h2 class="section-title" style="margin-bottom:0">@foldegade_<em>marialouisa</em></h2>
+      </div>
+      <a href="https://www.instagram.com/foldegade_marialouisa/" target="_blank" rel="noopener" class="btn-outline">Følg mig</a>
+    </div>
+    <!-- Instagram embed-widget indsættes her når siden er live -->
+    <div class="instagram-grid">
+      <div class="insta-placeholder"></div>
+      <div class="insta-placeholder"></div>
+      <div class="insta-placeholder"></div>
+      <div class="insta-placeholder"></div>
+      <div class="insta-placeholder"></div>
+      <div class="insta-placeholder"></div>
+    </div>
+    <p class="insta-note">* Instagram-feed tilføjes når siden er live</p>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="section-inner">
+    <span class="section-label">HVAD KUNDERNE SIGER</span>
+    <h2 class="section-title">Ord fra <em>glade kunder</em></h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Maria har en helt særlig evne til at lytte og forstå, hvad man ønsker sig. Jeg forlader altid med præcis det resultat, jeg drømte om."</p>
+        <span class="testimonial-author">— SOFIE H., VEJLE</span>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Bedste farvebehandling jeg nogensinde har fået. Så naturlig og smuk. Jeg kommer aldrig til at gå et andet sted hen."</p>
+        <span class="testimonial-author">— EMMA K., VEJLE</span>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Maria gjorde min brudefrisure til et drømmescenarie. Præcis hvad jeg ønskede — og det holdt hele natten igennem."</p>
+        <span class="testimonial-author">— LAURA M., HORSENS</span>
+      </div>
+    </div>
+    <a href="https://www.google.com/search?q=Maria+Louisa+frisør+Vejle" target="_blank" rel="noopener" class="google-badge">
+      ⭐ Se anmeldelser på Google →
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="kontakt">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="section-label">KONTAKT</span>
+        <h2 class="section-title">Lad os skabe<br>noget <em>smukt</em></h2>
+        <p>Skriv til mig, og jeg vender tilbage inden for 24 timer. Du er selvfølgelig også altid velkommen til at ringe direkte.</p>
+        <ul class="contact-details">
+          <li><span>ADRESSE</span><span>Foldegade 2, 7100 Vejle</span></li>
+          <li><span>TELEFON</span><span><a href="tel:+4526801972">26 80 19 72</a></span></li>
+          <li><span>ÅBNINGSTIDER</span><span>Man–Fre: 9–18<br>Lørdag: 9–15</span></li>
+          <li><span>INSTAGRAM</span><span><a href="https://www.instagram.com/foldegade_marialouisa/" target="_blank" rel="noopener">@foldegade_marialouisa</a></span></li>
+        </ul>
+        <div class="booking-note">
+          Online booking er på vej — skriv eller ring i mellemtiden, så finder vi en tid der passer dig. 🌷
+        </div>
+      </div>
+      <div>
+        <!-- Skift action-URL til din Formspree endpoint -->
+        <form class="contact-form" action="https://formspree.io/f/XXXXXXXX" method="POST" id="contactForm">
+          <div class="form-group">
+            <label for="name">NAVN</label>
+            <input type="text" id="name" name="name" placeholder="Dit fulde navn" required>
+          </div>
+          <div class="form-group">
+            <label for="email">EMAIL</label>
+            <input type="email" id="email" name="email" placeholder="din@email.dk" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">TELEFON</label>
+            <input type="tel" id="phone" name="phone" placeholder="26 80 19 72">
+          </div>
+          <div class="form-group">
+            <label for="service">ØNSKET YDELSE</label>
+            <select id="service" name="service">
+              <option value="">Vælg ydelse...</option>
+              <option>Herreklip</option>
+              <option>Dameklip</option>
+              <option>Børneklip</option>
+              <option>Farve / Reflekser</option>
+              <option>Specialteknik (balayage, babylights)</option>
+              <option>Toning</option>
+              <option>Andet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">BESKED</label>
+            <textarea id="message" name="message" placeholder="Fortæl gerne lidt om, hvad du ønsker..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit">Send besked</button>
+          <p id="form-success">✓ Tak for din besked! Jeg vender tilbage snarest.</p>
+        </form>
+      </div>
+    </div>
+
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2253.7!2d9.5362!3d55.7093!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zFoldegade+2%2C+7100+Vejle!5e0!3m2!1sda!2sdk!4v1"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Maria Louisa – Foldegade 2, Vejle">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-logo">MARIA LOUISA</span>
+  <span class="footer-text">© 2025 Maria Louisa · Frisør i Vejle · CVR: XXXXXXXX</span>
+  <div class="footer-social">
+    <a href="https://www.instagram.com/foldegade_marialouisa/" target="_blank" rel="noopener">INSTAGRAM</a>
+  </div>
+</footer>
+
+<button class="sticky-cta" id="stickyCta" onclick="document.getElementById('kontakt').scrollIntoView({behavior:'smooth'})">Kontakt mig →</button>
+
+<script>
+  window.addEventListener('scroll', () => {
+    document.getElementById('stickyCta').classList.toggle('visible', window.scrollY > 600);
+  });
+
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    const action = this.getAttribute('action');
+    if (action.includes('XXXXXXXX')) {
+      e.preventDefault();
+      document.getElementById('form-success').style.display = 'block';
+    }
+  });
+</script>
+
+</body>
+</html>
