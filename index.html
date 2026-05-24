@@ -3,13 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Maria Louisa – Frisør i Vejle | Foldegade 2</title>
-<meta name="description" content="Maria Louisa er frisør i Vejle med speciale i klip, farve, reflekser og specialteknikker som balayage og babylights. Book en tid på Foldegade 2, 7100 Vejle.">
-<meta name="keywords" content="frisør vejle, frisør foldegade, hårklip vejle, balayage vejle, babylights vejle, farve vejle, Maria Louisa frisør">
-<meta property="og:title" content="Maria Louisa – Frisør i Vejle">
-<meta property="og:description" content="Eksklusiv hårpleje i hjertet af Vejle. Klip, farve, reflekser og specialteknikker.">
+<title>Maria Louisa – Frisør i Vejle | Klip, Farve & Balayage | Foldegade 2</title>
+<meta name="description" content="Maria Louisa er frisør i Vejle med speciale i klip, farve, balayage og babylights. Oplev eksklusiv hårpleje med personlig omsorg på Foldegade 2, 7100 Vejle. Book din tid i dag.">
+<meta name="keywords" content="frisør vejle, frisør foldegade vejle, hårklip vejle, balayage vejle, babylights vejle, farve vejle, hårfarve vejle, frisør 7100, Maria Louisa frisør, eksklusiv frisør vejle">
+<meta property="og:title" content="Maria Louisa – Frisør i Vejle | Klip, Farve & Balayage">
+<meta property="og:description" content="Eksklusiv hårpleje i hjertet af Vejle. Klip, farve, reflekser og specialteknikker som balayage og babylights. Book din tid på Foldegade 2.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hairbymarialouisa.dk">
+<meta property="og:image" content="https://hairbymarialouisa.dk/images/maria.jpg">
+<meta name="geo.region" content="DK-83">
+<meta name="geo.placename" content="Vejle">
+<meta name="geo.position" content="55.7093;9.5362">
+<meta name="ICBM" content="55.7093, 9.5362">
 <link rel="canonical" href="https://hairbymarialouisa.dk">
 
 <!-- Google Analytics -->
@@ -42,12 +47,23 @@
     "latitude": 55.7093,
     "longitude": 9.5362
   },
-  "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "15:00" }
-  ],
   "priceRange": "kr.kr.",
-  "sameAs": ["https://www.instagram.com/foldegade_marialouisa/"]
+  "description": "Maria Louisa er frisør i Vejle med speciale i klip, farve, balayage og babylights. Eksklusiv hårpleje med personlig omsorg på Foldegade 2 i hjertet af Vejle.",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Frisørydelser",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Herreklip", "description": "Herreklip hos Maria Louisa i Vejle" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Dameklip", "description": "Dameklip hos Maria Louisa i Vejle" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Balayage", "description": "Balayage og specialfarveteknikker hos Maria Louisa i Vejle" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Babylights", "description": "Babylights og reflekser hos Maria Louisa i Vejle" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Farvebehandling", "description": "Hårfarve og toning hos Maria Louisa i Vejle" } }
+    ]
+  },
+  "sameAs": [
+    "https://www.instagram.com/foldegade_marialouisa/",
+    "https://www.facebook.com/profile.php?id=61584173632556"
+  ]
 }
 </script>
 
@@ -165,7 +181,7 @@ section { padding: 6rem 2rem; }
 
 /* TESTIMONIALS */
 .testimonials { background: var(--beige); }
-.testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 3rem; background: rgba(91,71,62,0.07); border: 1px solid rgba(91,71,62,0.07); }
+.testimonials-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: 3rem; background: rgba(91,71,62,0.07); border: 1px solid rgba(91,71,62,0.07); }
 .testimonial-card { padding: 2rem 1.8rem; background: var(--beige); }
 .testimonial-stars { color: var(--mauve); font-size: 0.75rem; letter-spacing: 0.15em; margin-bottom: 1rem; }
 .testimonial-text { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.05rem; line-height: 1.75; color: var(--espresso); margin-bottom: 1.2rem; }
@@ -219,7 +235,7 @@ footer { background: var(--espresso); padding: 2.8rem 2.5rem; display: flex; ali
   .price-grid { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: 1fr 1fr; }
   .gallery-item:nth-child(1) { grid-column: span 2; }
-  .testimonials-grid { grid-template-columns: 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr 1fr; }
   .instagram-grid { grid-template-columns: repeat(3, 1fr); }
   .info-strip { gap: 1.2rem; padding: 1rem 1.2rem; }
   .info-sep { display: none; }
@@ -248,6 +264,7 @@ footer { background: var(--espresso); padding: 2.8rem 2.5rem; display: flex; ali
     <p class="hero-eyebrow">FRISØR · FOLDEGADE 2, VEJLE</p>
     <h1>Skønhed starter<br>med at blive <em>set.</em></h1>
     <p class="hero-sub">Hos Maria Louisa handler hår om mere end klip.<br>Det handler om at føle sig som sig selv.</p>
+    <p style="font-size:0.72rem;letter-spacing:0.12em;color:var(--mauve);opacity:0.7;margin-top:-1rem;margin-bottom:2rem;">Frisør i Vejle · Klip · Farve · Balayage · Babylights</p>
     <div class="hero-actions">
       <button class="btn-primary" onclick="document.getElementById('kontakt').scrollIntoView({behavior:'smooth'})">Kontakt mig</button>
       <button class="btn-outline" onclick="document.getElementById('om').scrollIntoView({behavior:'smooth'})">Lær mig at kende</button>
@@ -265,11 +282,6 @@ footer { background: var(--espresso); padding: 2.8rem 2.5rem; display: flex; ali
   <div class="info-item">
     <span class="info-label">TELEFON</span>
     <span class="info-value"><a href="tel:+4526801972">26 80 19 72</a></span>
-  </div>
-  <div class="info-sep"></div>
-  <div class="info-item">
-    <span class="info-label">ÅBNINGSTIDER</span>
-    <span class="info-value">Man–Fre 9–18 · Lør 9–15</span>
   </div>
   <div class="info-sep"></div>
   <div class="info-item">
@@ -293,7 +305,7 @@ footer { background: var(--espresso); padding: 2.8rem 2.5rem; display: flex; ali
         <h2 class="section-title">Kreativitet<br>møder <em>omsorg</em></h2>
         <p>Mit navn er Maria Louisa, og jeg er frisør i hjertet af Vejle. Jeg tror på, at et godt hår ikke blot handler om teknik — det handler om at lytte, forstå og skabe noget, der føles som dig.</p>
         <p>Hvert besøg hos mig er en oplevelse, ikke bare en service. Du bliver set, hørt og forlader stolen med fornyet selvtillid og et smil.</p>
-        <p>Jeg arbejder med alt fra hverdagsklip til avancerede farveteknikker som balayage og babylights — altid med øje for det, der klæder netop dig.</p>
+        <p>Jeg arbejder med alt fra hverdagsklip til avancerede farveteknikker som balayage og babylights — altid med øje for det, der klæder netop dig. Finder du mig på Foldegade 2 i Vejle, er du altid velkommen til at kigge forbi eller ringe for at høre mere.</p>
         <div class="about-qualities">
           <span class="quality-badge">KREATIV</span>
           <span class="quality-badge">IMØDEKOMMENDE</span>
@@ -405,18 +417,23 @@ footer { background: var(--espresso); padding: 2.8rem 2.5rem; display: flex; ali
     <div class="testimonials-grid">
       <div class="testimonial-card">
         <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"Maria har en helt særlig evne til at lytte og forstå, hvad man ønsker sig. Jeg forlader altid med præcis det resultat, jeg drømte om."</p>
-        <span class="testimonial-author">— SOFIE H., VEJLE</span>
+        <p class="testimonial-text">"Maria Louisa er simpelt hen den sødeste og dygtigste frisør! Mit hår har ALDRIG set bedre ud. Hun er super grundig, tager sig god tid, og man føler sig simpelt hen så godt tilpas i hendes selskab — og som en million når man går ud af døren."</p>
+        <span class="testimonial-author">— NICOLINA, VEJLE</span>
       </div>
       <div class="testimonial-card">
         <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"Bedste farvebehandling jeg nogensinde har fået. Så naturlig og smuk. Jeg kommer aldrig til at gå et andet sted hen."</p>
-        <span class="testimonial-author">— EMMA K., VEJLE</span>
+        <p class="testimonial-text">"Hun er ikke bare dygtig, hun er også sød, lyttende og behagelig at være omkring. Maria Louisa har min varmeste anbefaling — selvom jeg bor i Aarhus kommer jeg gerne hos Maria Louisa."</p>
+        <span class="testimonial-author">— DORTE, ÅRHUS</span>
       </div>
       <div class="testimonial-card">
         <div class="testimonial-stars">★★★★★</div>
-        <p class="testimonial-text">"Maria gjorde min brudefrisure til et drømmescenarie. Præcis hvad jeg ønskede — og det holdt hele natten igennem."</p>
-        <span class="testimonial-author">— LAURA M., HORSENS</span>
+        <p class="testimonial-text">"Hun er helt fantastisk overfor dig som kunde, men også til at klippe. Et skønt menneske nede på jorden, og en dygtig frisør! Skønt selskab og god service."</p>
+        <span class="testimonial-author">— MATHILDE, VEJLE</span>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Maria udviste sin store kompetence og viden inden for håropsætning. Hun fik os alle til at føle os rigtigt godt tilpas og var meget opmærksom på hver vores ønsker. De bedste anbefalinger herfra."</p>
+        <span class="testimonial-author">— LINDA, VEJLE</span>
       </div>
     </div>
     <a href="https://www.google.com/search?q=Maria+Louisa+frisør+Vejle" target="_blank" rel="noopener" class="google-badge">
@@ -436,11 +453,10 @@ footer { background: var(--espresso); padding: 2.8rem 2.5rem; display: flex; ali
         <ul class="contact-details">
           <li><span>ADRESSE</span><span>Foldegade 2, 7100 Vejle</span></li>
           <li><span>TELEFON</span><span><a href="tel:+4526801972">26 80 19 72</a></span></li>
-          <li><span>ÅBNINGSTIDER</span><span>Man–Fre: 9–18<br>Lørdag: 9–15</span></li>
           <li><span>INSTAGRAM</span><span><a href="https://www.instagram.com/foldegade_marialouisa/" target="_blank" rel="noopener">@foldegade_marialouisa</a></span></li>
         </ul>
         <div class="booking-note">
-          Online booking er på vej — skriv eller ring i mellemtiden, så finder vi en tid der passer dig. 🌷
+          Skriv til mig eller ring, så finder vi en tid der passer ind i dit skema. 🌷
         </div>
       </div>
       <div>
@@ -491,9 +507,80 @@ footer { background: var(--espresso); padding: 2.8rem 2.5rem; display: flex; ali
   </div>
 </section>
 
+<!-- FAQ -->
+<section class="faq" id="faq" style="background:var(--beige);padding:5rem 2rem;">
+  <div class="section-inner">
+    <span class="section-label">SPØRGSMÅL & SVAR</span>
+    <h2 class="section-title">Ofte stillede <em>spørgsmål</em></h2>
+    <div style="margin-top:2.5rem;max-width:680px;">
+
+      <details style="border-bottom:0.5px solid rgba(181,138,148,0.25);padding:1.2rem 0;" open>
+        <summary style="font-size:0.9rem;font-weight:600;color:var(--espresso);cursor:pointer;letter-spacing:0.02em;list-style:none;">Hvor ligger Maria Louisa frisør?</summary>
+        <p style="font-size:0.85rem;line-height:1.85;color:var(--espresso);opacity:0.75;margin-top:0.8rem;">Jeg holder til på Foldegade 2, 7100 Vejle – centralt beliggende i hjertet af Vejle by. Nem adgang med offentlig transport og parkering i nærheden.</p>
+      </details>
+
+      <details style="border-bottom:0.5px solid rgba(181,138,148,0.25);padding:1.2rem 0;">
+        <summary style="font-size:0.9rem;font-weight:600;color:var(--espresso);cursor:pointer;letter-spacing:0.02em;list-style:none;">Hvad koster en klipning hos Maria Louisa i Vejle?</summary>
+        <p style="font-size:0.85rem;line-height:1.85;color:var(--espresso);opacity:0.75;margin-top:0.8rem;">En herreklip koster 450 kr., dameklip starter fra 495 kr. og børneklip koster 450 kr. Se hele prislisten længere oppe på siden.</p>
+      </details>
+
+      <details style="border-bottom:0.5px solid rgba(181,138,148,0.25);padding:1.2rem 0;">
+        <summary style="font-size:0.9rem;font-weight:600;color:var(--espresso);cursor:pointer;letter-spacing:0.02em;list-style:none;">Laver Maria Louisa balayage og babylights?</summary>
+        <p style="font-size:0.85rem;line-height:1.85;color:var(--espresso);opacity:0.75;margin-top:0.8rem;">Ja – specialteknikker som balayage og babylights er noget af det jeg brænder mest for. Prisen starter fra 2.000 kr. og afhænger af hårets længde og ønsket resultat.</p>
+      </details>
+
+      <details style="border-bottom:0.5px solid rgba(181,138,148,0.25);padding:1.2rem 0;">
+        <summary style="font-size:0.9rem;font-weight:600;color:var(--espresso);cursor:pointer;letter-spacing:0.02em;list-style:none;">Hvordan booker jeg en tid?</summary>
+        <p style="font-size:0.85rem;line-height:1.85;color:var(--espresso);opacity:0.75;margin-top:0.8rem;">Ring til mig på <a href="tel:+4526801972" style="color:var(--mauve);">26 80 19 72</a> eller send en besked via kontaktformularen, så finder vi en tid der passer ind i dit skema.</p>
+      </details>
+
+      <details style="padding:1.2rem 0;">
+        <summary style="font-size:0.9rem;font-weight:600;color:var(--espresso);cursor:pointer;letter-spacing:0.02em;list-style:none;">Hvornår kan jeg komme til?</summary>
+        <p style="font-size:0.85rem;line-height:1.85;color:var(--espresso);opacity:0.75;margin-top:0.8rem;">Skriv til mig via kontaktformularen eller ring på <a href="tel:+4526801972" style="color:var(--mauve);">26 80 19 72</a>, så finder vi en tid der passer ind i dit skema.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hvor ligger Maria Louisa frisør?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Maria Louisa frisør ligger på Foldegade 2, 7100 Vejle – centralt beliggende i hjertet af Vejle by." }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvad koster en klipning hos Maria Louisa i Vejle?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Herreklip koster 450 kr., dameklip starter fra 495 kr. og børneklip koster 450 kr." }
+    },
+    {
+      "@type": "Question",
+      "name": "Laver Maria Louisa balayage og babylights i Vejle?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ja, Maria Louisa specialiserer sig i balayage, babylights og andre specialfarveteknikker. Prisen starter fra 2.000 kr." }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvordan booker jeg en tid hos frisøren i Vejle?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Ring på 26 80 19 72 eller send en besked via kontaktformularen på hairbymarialouisa.dk, så finder vi en tid der passer." }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvornår kan jeg komme til hos Maria Louisa frisør i Vejle?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Skriv via kontaktformularen på hairbymarialouisa.dk eller ring på 26 80 19 72, så finder vi en tid der passer ind i dit skema." }
+    }
+  ]
+}
+</script>
+
 <footer>
   <span class="footer-logo">MARIA LOUISA</span>
-  <span class="footer-text">© 2025 Maria Louisa · Frisør i Vejle · CVR: XXXXXXXX</span>
+  <span class="footer-text">© 2025 Maria Louisa · Frisør i Vejle</span>
   <div class="footer-social">
     <a href="https://www.instagram.com/foldegade_marialouisa/" target="_blank" rel="noopener">INSTAGRAM</a>
   </div>
